@@ -1,0 +1,6 @@
+{
+  "name": "SyncFlow Studio",
+  "description": "High-engagement 30s+ video discovery, viral scoring, AI content strategy, analytics, and multi-platform publishing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
